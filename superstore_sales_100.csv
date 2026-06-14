@@ -1,0 +1,101 @@
+Order_ID,Region,Category,Segment,Quantity,Discount,Sales,Profit
+1,South,Office Supplies,Consumer,8,0.18,819.2,61.46
+2,South,Office Supplies,Consumer,4,0.04,412.8,30.47
+3,South,Technology,Corporate,6,0.0,3009.0,334.54
+4,West,Technology,Consumer,9,0.09,4103.0,598.15
+5,West,Office Supplies,Corporate,3,0.11,333.4,42.13
+6,North,Furniture,Home Office,5,0.14,1042.0,237.45
+7,West,Technology,Corporate,9,0.0,4451.0,873.82
+8,South,Office Supplies,Home Office,8,0.01,977.4,142.17
+9,South,Technology,Corporate,6,0.06,2773.0,302.98
+10,West,Office Supplies,Corporate,2,0.12,260.2,35.26
+11,South,Office Supplies,Corporate,7,0.16,716.6,80.96
+12,West,Furniture,Home Office,5,0.18,1063.0,117.81
+13,East,Furniture,Consumer,1,0.0,208.0,43.95
+14,North,Office Supplies,Home Office,1,0.21,78.8,-4.36
+15,West,Furniture,Home Office,10,0.03,2381.0,531.55
+16,East,Technology,Home Office,7,0.2,2786.0,548.44
+17,North,Technology,Home Office,1,0.11,441.0,77.75
+18,East,Furniture,Corporate,7,0.23,1323.5,200.49
+19,West,Office Supplies,Corporate,3,0.01,357.4,61.82
+20,East,Technology,Home Office,7,0.12,3072.0,339.81
+21,South,Furniture,Home Office,3,0.05,727.5,130.42
+22,East,Technology,Consumer,6,0.14,2573.0,374.03
+23,North,Technology,Corporate,7,0.27,2566.0,226.29
+24,North,Furniture,Corporate,9,0.25,1639.5,108.1
+25,East,Office Supplies,Corporate,5,0.21,467.0,35.74
+26,West,Office Supplies,Consumer,4,0.11,434.2,94.78
+27,North,Technology,Corporate,3,0.09,1370.0,109.19
+28,West,Furniture,Corporate,6,0.01,1530.0,357.64
+29,West,Office Supplies,Corporate,5,0.15,491.0,70.43
+30,South,Office Supplies,Home Office,8,0.07,879.8,118.39
+31,West,Technology,Corporate,1,0.05,483.0,48.96
+32,North,Furniture,Home Office,4,0.0,1016.0,221.1
+33,South,Office Supplies,Consumer,1,0.12,93.6,10.39
+34,North,Furniture,Consumer,9,0.06,2095.0,474.06
+35,North,Office Supplies,Corporate,9,0.15,869.0,201.7
+36,South,Technology,Consumer,5,0.26,1808.0,204.35
+37,South,Office Supplies,Home Office,4,0.27,332.4,35.87
+38,East,Office Supplies,Corporate,8,0.18,835.2,101.67
+39,North,Furniture,Consumer,2,0.05,506.0,77.25
+40,South,Office Supplies,Consumer,9,0.05,1043.0,120.51
+41,South,Furniture,Home Office,3,0.2,582.0,80.24
+42,North,Office Supplies,Corporate,7,0.08,751.8,176.5
+43,North,Furniture,Corporate,8,0.19,1667.0,213.57
+44,South,Furniture,Home Office,1,0.06,245.0,34.39
+45,South,Office Supplies,Consumer,1,0.3,63.0,-14.74
+46,West,Furniture,Home Office,9,0.29,1639.5,221.5
+47,North,Furniture,Home Office,1,0.02,279.0,29.37
+48,South,Furniture,Home Office,2,0.17,459.0,85.59
+49,South,Office Supplies,Corporate,8,0.06,898.4,217.08
+50,North,Technology,Home Office,10,0.26,3666.0,796.19
+51,North,Furniture,Corporate,7,0.09,1567.5,332.27
+52,South,Furniture,Consumer,10,0.0,2485.0,536.04
+53,South,Furniture,Corporate,3,0.1,716.0,117.74
+54,North,Office Supplies,Corporate,3,0.14,321.6,65.41
+55,West,Technology,Corporate,6,0.08,2751.0,596.79
+56,North,Technology,Consumer,1,0.25,384.0,19.81
+57,North,Furniture,Corporate,4,0.12,928.0,162.8
+58,West,Furniture,Corporate,3,0.24,582.0,65.45
+59,North,Technology,Corporate,5,0.06,2361.0,518.42
+60,South,Furniture,Consumer,1,0.05,187.5,24.1
+61,West,Technology,Consumer,8,0.28,2830.0,657.79
+62,South,Office Supplies,Home Office,5,0.18,508.0,44.03
+63,East,Office Supplies,Corporate,9,0.1,1013.0,78.96
+64,West,Furniture,Corporate,4,0.05,915.0,83.42
+65,North,Furniture,Consumer,5,0.12,1059.0,243.59
+66,South,Technology,Home Office,10,0.19,4057.0,651.12
+67,East,Furniture,Home Office,2,0.01,476.0,113.16
+68,North,Technology,Consumer,1,0.24,372.0,65.3
+69,East,Office Supplies,Consumer,8,0.27,693.8,60.82
+70,West,Office Supplies,Corporate,3,0.19,327.6,11.17
+71,West,Furniture,Corporate,10,0.1,2206.0,210.79
+72,West,Furniture,Consumer,8,0.22,1530.0,352.07
+73,East,Technology,Consumer,8,0.24,3038.0,596.91
+74,East,Technology,Home Office,8,0.26,3005.0,652.92
+75,North,Furniture,Consumer,7,0.23,1326.5,286.65
+76,South,Technology,Consumer,6,0.09,2698.0,385.35
+77,East,Furniture,Home Office,9,0.1,2052.0,390.24
+78,West,Office Supplies,Home Office,5,0.03,543.0,70.78
+79,East,Office Supplies,Consumer,7,0.23,634.8,37.63
+80,West,Technology,Home Office,10,0.13,4386.0,744.93
+81,West,Office Supplies,Home Office,9,0.23,797.6,54.52
+82,West,Office Supplies,Consumer,8,0.02,939.8,215.68
+83,East,Technology,Consumer,5,0.07,2282.0,320.75
+84,West,Furniture,Consumer,7,0.3,1178.0,134.37
+85,North,Office Supplies,Consumer,6,0.21,591.8,117.53
+86,West,Office Supplies,Home Office,2,0.14,213.4,29.95
+87,North,Furniture,Consumer,7,0.22,1391.0,145.44
+88,North,Furniture,Consumer,9,0.26,1652.0,228.7
+89,South,Technology,Consumer,5,0.01,2509.0,623.25
+90,South,Furniture,Home Office,3,0.29,499.5,25.07
+91,West,Furniture,Home Office,1,0.19,154.5,17.03
+92,North,Furniture,Corporate,8,0.12,1733.0,309.34
+93,South,Technology,Corporate,8,0.11,3559.0,434.62
+94,East,Furniture,Home Office,6,0.01,1507.0,198.86
+95,South,Furniture,Consumer,3,0.25,593.5,64.52
+96,North,Furniture,Consumer,2,0.02,469.0,104.57
+97,East,Furniture,Home Office,8,0.11,1794.0,279.02
+98,East,Office Supplies,Home Office,5,0.22,506.0,101.91
+99,East,Office Supplies,Consumer,1,0.14,151.2,1.54
+100,South,Furniture,Home Office,6,0.21,1203.0,279.69
